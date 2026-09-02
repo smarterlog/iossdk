@@ -38,6 +38,23 @@ AIPipe iOS/macOS SDK 用于在 iOS 和 macOS 应用中捕获异常和日志，�
 | `+flush` | 立即上报队列 |
 | `+setEnabled:` | 启用/禁用 |
 
+## 集成方式
+
+根据项目结构，在 `Podfile` 中配置路径：
+
+```ruby
+# 方式一：AIPipe 与你的 App 项目同级（如 my-app/ 与 aipipe/ 并列）
+pod 'AIPipe', :path => '../aipipe/sdk/ios'
+
+# 方式二：AIPipe 作为 git submodule 放在 vendor 下
+# pod 'AIPipe', :path => 'vendor/aipipe/sdk/ios'
+
+# 方式三：Monorepo 内（sdk 与 apps 同级）
+# pod 'AIPipe', :path => '../../sdk/ios'
+```
+
+然后执行 `pod install`。
+
 ## 最小用法（Objective-C）
 
 ```objc

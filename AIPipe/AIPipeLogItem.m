@@ -30,6 +30,9 @@
     if (self.topic) {
         dict[@"topic"] = self.topic;
     }
+    if (self.traceId) {
+        dict[@"trace_id"] = self.traceId;
+    }
     
     return [dict copy];
 }
